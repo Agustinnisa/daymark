@@ -16,7 +16,7 @@ const AUTH_ERRORS = {
 
 module.exports = (db) => {
   const app = express();
-  app.use(helmet(), express.json({ limit: '10kb' }), express.static(path.join(__dirname, 'public')));
+  app.use(helmet(), express.json({ limit: '10kb' }), express.static(path.join(__dirname, 'public'), { extensions: ['html'] }));
   const fail = (res, status, message) => res.status(status).json({ message });
 
   app.post('/api/auth/:action', async (req, res) => {
