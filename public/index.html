@@ -1,0 +1,19 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tugas | Daymark</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body class="app">
+<aside><p class="brand">Daymark</p><div class="tower" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="percent"></p><p id="summary"></p><button id="logout" class="ghost">Keluar</button></aside>
+<main><h1 id="today"></h1><p id="msg" role="status"></p>
+<section aria-label="Tugas selesai 7 hari terakhir"><h2>7 hari terakhir</h2><ol id="week"></ol></section>
+<form id="add" class="card"><label>Judul<input name="title" required maxlength="120" placeholder="Apa yang mau dikerjakan?"></label>
+<label>Catatan<input name="description" maxlength="500"></label>
+<label>Tenggat<input name="due_date" type="date"></label><label class="daily"><input type="checkbox" name="daily"> Ulangi setiap hari sampai tenggat</label>
+<button>Tambah tugas</button></form>
+<nav><button data-f="all">Semua</button><button data-f="open">Belum</button><button data-f="done">Selesai</button>
+<input id="search" type="search" placeholder="Cari tugas" aria-label="Cari tugas"></nav>
+<div id="list"></div><button id="clear" class="ghost">Hapus yang selesai</button></main>
+<dialog id="editor"><form method="dialog" id="edit"><h2>Ubah tugas</h2><label>Judul<input name="title" required maxlength="120" placeholder="Apa yang mau dikerjakan?"></label>
+<label>Catatan<input name="description" maxlength="500"></label>
+<label>Tenggat<input name="due_date" type="date"></label>
+<button value="save">Simpan</button><button value="cancel" class="ghost" formnovalidate>Batal</button></form></dialog>
+<script src="app.js"></script></body></html>
